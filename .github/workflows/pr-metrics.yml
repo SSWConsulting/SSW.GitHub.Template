@@ -22,7 +22,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: microsoft/PR-Metrics@v1.7.11
+      - uses: microsoft/PR-Metrics@v1.8.4
         name: PR Metrics
         env:
           PR_METRICS_ACCESS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
