@@ -15,7 +15,7 @@ jobs:
     steps:
       - name: 🔍 Find Closed Duplicate Issues
         id: find_duplicates
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
@@ -77,7 +77,7 @@ jobs:
 
 
       - name: 💬 Add Comment to Duplicates
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         # Pass the JSON string from the previous step into an environment variable
         env:
           DUPLICATE_DETAILS_JSON: ${{ steps.find_duplicates.outputs.duplicate_details_json }}
